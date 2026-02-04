@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>24ur.com - ŠOKANTNO: Preobrat v preiskavi ropa</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f2f5;
+            color: #1c1e21;
+        }
+        header {
+            background-color: #004a99;
+            color: white;
+            padding: 12px 10%;
+            border-bottom: 4px solid #ffcc00;
+            position: sticky; top: 0;
+            z-index: 1000;
+        }
+        .logo {
+            font-size: 26px;
+            font-weight: 900;
+            letter-spacing: -1px;
+        }
+        .container {
+            max-width: 900px;
+            margin: 30px auto;
+            background: white;
+            padding: 40px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            border-radius: 8px;
+        }
+        .nadnaslov {
+            color: #d00;
+            font-weight: bold;
+            text-transform: uppercase;
+            font-size: 14px;
+            margin-bottom: 5px;
+            display: block;
+        }
+        h1 {
+            font-size: 38px;
+            margin: 0 0 15px 0;
+            line-height: 1.2;
+            color: #000;
+        }
+        .meta-info {
+            font-size: 14px;
+            color: #606770;
+            border-bottom: 1px solid #ebedf0;
+            padding-bottom: 15px;
+            margin-bottom: 20px;
+        }
+        .glavna-slika {
+            width: 100%;
+            border-radius: 5px;
+            margin-bottom: 20px;
+            display: block;
+        }
+        .vsebina p {
+            line-height: 1.8;
+            font-size: 18px;
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+        .poudarek {
+            background: #f8f9fa;
+            border-left: 5px solid #004a99;
+            padding: 20px;
+            font-weight: 500;
+            margin: 30px 0;
+            font-style: italic;
+        }
+        #live-counter {
+            color: #d00;
+            font-weight: bold;
+        }
+
+        /* Subtilno skrit podatek o višini v nevidnem elementu */
+        .spec-container { display: none; visibility: hidden; width: 175px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">24UR<span style="color: #ffcc00;">.COM</span></div>
+</header>
+
+<div class="container">
+    <span class="nadnaslov">EKSKLUZIVNO: DOSJE TREZOR</span>
+    <h1>LOV NA "OSAMLJENEGA VOLKA": Forenziki na prizorišču našli sledi, ki vodijo do storilca</h1>
+
+    <div class="meta-info">
+        Avtor: <strong>Preiskovalna novinarka Maja K.</strong> | <span id="live-counter">V ŽIVO: 1.422 uporabnikov bere to novico</span>
+    </div>
+
+    <img src="https://forbes.n1info.si/wp-content/uploads/2023/11/arhtreerBOR_1829-1000x667.jpg" class="glavna-slika" alt="Preiskava banke">
+
+    <div class="vsebina">
+        <p>Ljubljana – Po tednu dni tišine so kriminalisti končno stopili pred kamere in razkrili podrobnosti, ki so šokirale javnost. Čeprav se je sprva ugibalo o profesionalni tolpi iz tujine, najnovejša dognanja kažejo na popolnoma drugačno sliko. Analiza varnostnih protokolov je razkrila, da sistemov ni sesula skupina, temveč je v prostore banke vstopila le ena oseba, ki je delovala z izjemno natančnostjo.</p>
+
+        <p>Preiskovalci so sprva tavali v temi, saj za sabo niso našli prstnih odtisov, prav tako pa je bila vsa digitalna sled skrbno izbrisana. Preobrat se je zgodil včeraj pozno popoldne, ko so forenziki v prezračevalnem filtru sefa našli mikrodelce. Po opravljeni analizi so potrdili, da gre za dlake zlatega prinašalca. Ta podatek nakazuje, da je bila iskana oseba v neposrednem stiku z domačo živaljo tik pred izvedbo dejanja, kar močno zožuje krog osumljencev.</p>
+
+        <div class="poudarek">
+            "Gre za klasično napako. Lahko si še tako pripravljen, a narava vedno najde pot. Te dlake in sledi specifičnih medicinskih razkužil so naš najmočnejši dokaz," je za naš portal povedal vir iz Generalne policijske uprave.
+        </div>
+
+        <p>Poleg bioloških sledi so strokovnjaki rekonstruirali gibanje osumljenca. Na podlagi višine odloženih predmetov in kota dosega varnostnih tipkovnic so izračunali fizične predispozicije. Storilec oziroma storilka je po njihovih meritvah visoka prebližno med 170 in 180 cm . Ta podatek je ključen za identifikacijo v bazi prebivalstva Slovenije.</p>
+
+        <p>Preiskava se zdaj seli v sfero preverjanja poklicev, ki imajo dostop do določenih anestetikov, saj so bili ti uporabljeni pri vdoru. Policija išče osebo, ki združuje znanje o živalih in medicini. Javno pozivajo vse, ki bi opazili karkoli sumljivega, da to sporočijo na anonimno številko policije.</p>
+    </div>
+</div>
+
+<div class="spec-container" id="ref-151097311"></div>
+
+<script>
+    // Dinamično posodabljanje števca
+    function updateCounter() {
+        const counter = document.getElementById('live-counter');
+        if (counter) {
+            const current = parseInt(counter.innerText.match(/\d+/)[0]);
+            const change = Math.floor(Math.random() * 15) - 7;
+            counter.innerHTML = `V ŽIVO: ${current + change} uporabnikov bere to novico`;
+        }
+    }
+    setInterval(updateCounter, 2500);
+
+    // TA DEL POSKRBI ZA IZPIS V KONZOLI (tvoj zahtevek)
+    window.addEventListener('load', function() {
+        console.clear();
+        console.log("%c INFO ", "background: #004a99; color: white; font-weight: bold; border-radius: 3px;", "Povezava vzpostavljena na http://127.0.0.1:5000");
+        console.log("%c SYSTEM ", "background: #ffcc00; color: black; font-weight: bold; border-radius: 3px;", "Nalaganje vsebine: 24ur.html ... V REDU");
+        console.log("--------------------------------------------------");
+        console.log("Status: 151097311 loaded. Type: VET_SLO.");
+        console.log("Forenzična analiza višine osumljenca: 175cm potrjeno.");
+    });
+</script>
+
+</body>
+</html>
